@@ -1,27 +1,74 @@
 
 # Hi, I'm Youssef 👋
 
-Computer Science student at **TU Hamburg (TUHH)**.  
-Interested in **software engineering**, **full-stack development**, and **applied AI**.
+Computer Science student at **TU Hamburg (TUHH)**.
+
+Interested in **software engineering**, **full-stack development**, **applied AI**, and **intelligent automation**.
+
+🌐 [Portfolio](https://youssef-besbes-portfolio.vercel.app/) · 💼 [LinkedIn](https://www.linkedin.com/in/youssef-besbes-112913356)
 
 ## Currently
 
+- Developing AI-powered applications and full-stack software solutions
+- Building projects involving agentic AI, intelligent automation, and operational decision-making
 - Developing an **AI Study Assistant** with Python, FastAPI, and RAG
-- Improving my skills in backend development, testing, and AI applications
+- Improving my skills in backend development, software architecture, testing, and cloud deployment
 - Looking for **working student opportunities** in Hamburg or remote
 
-## Projects
+## Featured Projects
+
+### 🏨 StayPilot AI — Intelligent Hospitality Operations
+
+An AI-powered hospitality platform developed independently during **Big Berlin Hack 2026** for the Arbio challenge.
+
+StayPilot combines an intelligent guest concierge with an operational management platform, helping hospitality teams automate routine support, prioritize incidents, and coordinate complex resolutions.
+
+**Key features:**
+
+- Real-time voice concierge with streaming transcription and automatic spoken responses
+- Autonomous troubleshooting and resolution of routine guest requests
+- Context-aware ticket prioritization
+- Emergency escalation and human handoff
+- Building-level incident detection and correlation
+- Intelligent relocation workflows with guest consent
+- AI-assisted external research and operational analytics
+- Independent visitor sessions and persistent database storage
+
+**Tech:** Python, FastAPI, JavaScript, SQLAlchemy, PostgreSQL, Google Gemini, Gradium, Tavily, ClickHouse
+
+**Deployment:** Vercel and Neon PostgreSQL
+
+**Testing:** 125 automated tests passed
+
+**Status:** Completed prototype, publicly deployed with all four partner integrations verified in production
+
+🌐 **[Live Demo](https://staypilotai.vercel.app/)** · 💻 **[Source Code](https://github.com/youssefbesbes70-png/staypilot-ai)**
+
+*No registration or password required.*
+
+---
 
 ### 🧠 MarketMind — Intelligent Marketplace Observability
 
-An AI-assisted marketplace monitoring platform that detects payment anomalies, investigates relationships between business metrics using a typed graph, and visualizes findings in an interactive dashboard.
+An AI-assisted marketplace monitoring platform developed during **HackLab Berlin 2026** for Almedia's agentic monitoring challenge.
 
-Includes automated anomaly detection, graph-based investigation, formula-based metric extension, and optional Claude AI explanations.
+The platform detects payment anomalies, investigates relationships between business metrics using a typed graph, and visualizes findings in an interactive dashboard.
 
-**Tech:** Python, Pandas, NetworkX, Streamlit, Plotly, Claude API, Pytest  
+**Key features:**
+
+- Automated anomaly detection
+- Graph-based root cause investigation
+- Formula-based metric extension
+- Interactive monitoring dashboard
+- Optional Claude AI explanations
+
+**Tech:** Python, Pandas, NetworkX, Streamlit, Plotly, Claude API, Pytest
+
 **Status:** Completed prototype, deployed online
 
 🌐 **[Live Demo](https://marketmind-almedia-demo.vercel.app/)** · 💻 **[Source Code](https://github.com/youssefbesbes70-png/marketmind-almedia)**
+
+---
 
 ### 🏠 Archytas — Full-Stack Real Estate Platform
 
@@ -29,11 +76,15 @@ A live, bilingual platform for browsing residential projects and apartments, wit
 
 Includes an authenticated admin dashboard and REST API for managing projects, apartments, uploads, and contact messages.
 
-**Tech:** React, TypeScript, Node.js, Express, PostgreSQL, Cloudinary  
-**Deployment:** Vercel and Render  
+**Tech:** React, TypeScript, Node.js, Express, PostgreSQL, Cloudinary
+
+**Deployment:** Vercel and Render
+
 **Status:** Frontend and backend completed and deployed
 
-[Live Website](https://www.archytas-immobiliere.com/) · [Source Code](https://github.com/youssefbesbes70-png/real-estate-website)
+🌐 **[Live Website](https://www.archytas-immobiliere.com/)** · 💻 **[Source Code](https://github.com/youssefbesbes70-png/real-estate-website)**
+
+---
 
 ### 📚 AI Study Assistant
 
@@ -41,36 +92,79 @@ A study application that answers questions about lecture PDFs using retrieval-au
 
 Includes summaries, flashcards, and quizzes. Currently improving retrieval quality and testing answers against source documents.
 
-**Tech:** Python, FastAPI, React, TypeScript, SentenceTransformers, Ollama  
+**Tech:** Python, FastAPI, React, TypeScript, SentenceTransformers, Ollama
+
 **Status:** In progress
 
-[Source Code](https://github.com/youssefbesbes70-png/ai-study-assistant)
+💻 **[Source Code](https://github.com/youssefbesbes70-png/ai-study-assistant)**
 
 ## Hackathons & Experience
+
+### 🚀 Big Berlin Hack 2026 — Arbio Challenge
+
+**November 28–29, 2026 | Berlin, Germany**
+
+Independently designed, developed, tested, and deployed **StayPilot AI**, an intelligent hospitality operations platform.
+
+Integrated four AI and data technology partners:
+
+- **Google Gemini** — language understanding and AI-assisted decisions
+- **Gradium** — real-time speech transcription and voice generation
+- **Tavily** — external research and information retrieval
+- **ClickHouse** — operational event analytics
+
+Gained hands-on experience in agentic AI, real-time voice processing, event-driven workflows, software architecture, automated testing, and cloud deployment.
+
+Delivered a publicly accessible application with isolated visitor sessions, persistent PostgreSQL storage, and server-side usage protection.
+
+[Explore StayPilot AI](https://staypilotai.vercel.app/)
 
 ### 🚀 HackLab Berlin 2026 — Robotics × AI Hackathon
 
 **November 21–22, 2026 | Berlin, Germany**
 
-Participated in Almedia's **"Eye of the System: Fully Agentic Monitoring"** challenge, collaborating with a teammate to build and demonstrate MarketMind.
+Participated in Almedia's **"Eye of the System: Fully Agentic Monitoring"** challenge, collaborating with a teammate to build and demonstrate **MarketMind**.
 
-Gained practical experience in rapid prototyping, integrating software components, debugging, testing, and presenting a technical solution under time constraints.
+Contributed to the development of the metric dependency graph, synthetic data generation, formula evaluation, integration testing, and monitoring functionality.
 
-Connected with software engineers, AI professionals, and other developers while exchanging ideas and learning from their experiences.
+Gained practical experience in rapid prototyping, software integration, debugging, testing, teamwork, and presenting technical solutions under time constraints.
 
-## Skills
+[Explore MarketMind](https://marketmind-almedia-demo.vercel.app/)
 
-- **Languages:** Python, JavaScript, TypeScript, C, C++, SQL
-- **Frontend:** React, HTML, CSS, Streamlit, Plotly
-- **Backend:** Node.js, Express, FastAPI, REST APIs
-- **Database:** PostgreSQL
-- **AI & Data:** Pandas, NetworkX, Claude API, RAG, Ollama
-- **Tools:** Git, GitHub, Pytest, VS Code, Vercel, Render
+## Technical Skills
+
+| Category | Technologies |
+|---|---|
+| Languages | Python, JavaScript, TypeScript, C, C++, SQL |
+| Frontend | React, HTML, CSS, Streamlit, Plotly |
+| Backend | FastAPI, Node.js, Express, REST APIs, SQLAlchemy |
+| Databases | PostgreSQL, SQLite, ClickHouse |
+| AI & LLMs | Google Gemini, Claude API, Ollama, RAG, SentenceTransformers |
+| Voice & Research | Gradium, Tavily |
+| Data Processing | Pandas, NetworkX |
+| Testing | Pytest, Unit Testing, Integration Testing |
+| Cloud & Deployment | Vercel, Render, Neon, Cloudinary |
+| Development Tools | Git, GitHub, VS Code |
 
 ## Teaching Experience
 
-Programming tutor at TUHH, helping **20+ students** understand code, algorithms, and debugging through weekly sessions prepared with a fellow tutor.
+Programming tutor at **TU Hamburg (TUHH)**, helping **20+ students** understand programming, algorithms, and debugging through weekly sessions prepared with a fellow tutor.
+
+Developing communication, problem-solving, teamwork, and technical teaching skills alongside my computer science studies.
+
+## Education
+
+🎓 **B.Sc. Computer Science**
+
+Hamburg University of Technology (TUHH), Germany
 
 ## Connect
 
-[LinkedIn](https://www.linkedin.com/in/youssef-besbes-112913356) · [Portfolio](https://youssef-besbes-portfolio.vercel.app/) · [GitHub](https://github.com/youssefbesbes70-png)
+- 💼 [LinkedIn](https://www.linkedin.com/in/youssef-besbes-112913356)
+- 🌐 [Personal Portfolio](https://youssef-besbes-portfolio.vercel.app/)
+- 💻 [GitHub](https://github.com/youssefbesbes70-png)
+
+---
+
+*Always open to learning new technologies, collaborating on interesting projects, and taking on new challenges.*
+
